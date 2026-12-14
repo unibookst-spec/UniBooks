@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #49382a;
+    background: #faf6f0;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background: #e9d8c4;
+    padding: 25px 18px;
+}
+
+.sidebar h2 {
+    font-size: 28px;
+    margin: 0 0 25px;
+}
+
+.sidebar p {
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.sidebar nav a {
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #49382a;
+}
+
+.sidebar nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    margin-left: 220px;
+    padding: 30px 35px;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 0 0 16px;
+}
+
+.subtitle {
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+section {
+    background: #ffffff;
+    border: 1px solid #d4c4b2;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    font-size: 21px;
+    margin: 0 0 18px;
+}
+
+.form-row {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.search-row {
+    grid-template-columns: 2fr 1fr;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    border: 1px solid #d4c4b2;
+    background: #ffffff;
+    color: #49382a;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+textarea {
+    height: 48px;
+    resize: vertical;
+}
+
+button, .button {
+    display: inline-block;
+    background: #e3cdb5;
+    color: #49382a;
+    border: 1px solid #d4c4b2;
+    padding: 12px 22px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .button:hover {
+    background: #d9bfa3;
+}
+
+.cancel {
+    margin-left: 15px;
+    color: #49382a;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: #f0e4d5;
+    padding: 14px 10px;
+}
+
+td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #e6ded4;
+    overflow-wrap: anywhere;
+}
+
+td a {
+    color: #49382a;
+    margin-right: 8px;
+}
+
+.inline {
+    display: inline;
+}
+
+.small {
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+.message {
+    background: #f0e4d5;
+    border: 1px solid #d4c4b2;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.empty {
+    min-height: 200px;
+}
+
+.empty h3 {
+    font-size: 18px;
+}
+
+.book-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.book-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #d4c4b2;
+    padding: 20px;
+    gap: 20px;
+}
+
+.book-info {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.book-item h3 {
+    margin-top: 0;
+}
+
+.book-info p {
+    font-size: 14px;
+    margin: 9px 0;
+}
+
+.book-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+.status {
+    background: #f0e4d5;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .two, .three, .search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .book-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
